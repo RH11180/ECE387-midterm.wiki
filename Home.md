@@ -31,8 +31,10 @@ For example
 ![](https://github.com/RH11180/ECE387-midterm/blob/master/receiver%20actual.jpg)
 
 # Code
+[Transmitter](https://github.com/RH11180/ECE387-midterm/blob/master/Transmiter.ino)
+
 [Receiver](https://github.com/RH11180/ECE387-midterm/blob/master/receiver.ino)
-Transmitter
+
 # Demonstration
 
 # Problems
