@@ -39,4 +39,4 @@ For example
 
 # Problems
 
-# Conclusion
+# Possible future modifications
