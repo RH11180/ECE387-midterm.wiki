@@ -37,7 +37,8 @@ For example
 
 [Receiver](https://github.com/RH11180/ECE387-midterm/blob/master/receiver.ino)
 
-
+# Demo
+[https://youtu.be/xk54YBxvuvY](video)
 
 # Problems
 ## Problems encountered and solved 
