@@ -12,6 +12,16 @@ The LED will be illuminated when there is an object near the ultrasound module t
 
 The Arduino will send a high signal to HC-SR04 module, one of the speaker on the module will send an ultrasound wave and another speaker receive the wave that reflected by the object to be measured. The distance of the ultrasonic module and the object can be calculated by the time difference between the wave transmitted and the received. When the distance smaller the threshold, Xbee module will send signal to Arduino board and board will turn the LED on. 
 
+## Xbee connect to circuit
+Using Xbee explorer regulated to connect the power, ground, serial input/output.
+![](https://github.com/RH11180/ECE387-midterm/blob/master/explorer.jpg)
+After welding stitches
+![](https://github.com/RH11180/ECE387-midterm/blob/master/xbee%26explorer.jpg)
+
+## Xbee connect to computer
+Using the microusb of the Xbee USB adapter to read and write settings from computer. 
+![](https://github.com/RH11180/ECE387-midterm/blob/master/usb.jpg)
+
 ## Xbee wireless setting
 Use Xbee USB adapter to connect Xbee chip with computer and download software called XCTU. In the software, user should be able to see Xbee's settings. If you are implementing peer-to-peer communication, you only need to adjust two chip at the same channel and same pin ID. Then set master chip to "coordinator" and slave chip to "end device".
 For example
@@ -61,3 +71,5 @@ Arduino function "map":https://www.arduino.cc/reference/en/language/functions/ma
 How  HC - SR04 work and how to calculate the distance, Ultrasonic Ranging Module HC - SR04:http://www.micropik.com/PDF/HCSR04.pdf
 Exploring XBees and XCTU：https://learn.sparkfun.com/tutorials/exploring-xbees-and-xctu 
 Transfer data through xbee：http://www.ardumotive.com/how-to-use-xbee-modules-as-transmitter--receiver-en.html
+Picture of USB adapter:https://www.amazon.com/gp/product/B017KGBP6Y/ref=oh_aui_detailpage_o02_s00?ie=UTF8&psc=1
+Piture of Xbee explorer regulated:https://www.amazon.com/gp/product/B008O9431G/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1
