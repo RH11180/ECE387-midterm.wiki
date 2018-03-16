@@ -11,9 +11,17 @@ The LED will be illuminated when there is an object near the ultrasound module t
 # How does it work
 The Arduino will send a high signal to HC-SR04 module, one of the speaker on the module will send an ultrasound wave and another speaker receive the wave that reflected by the object to be measured. The distance of the ultrasonic module and the object can be calculated by the time difference between the wave transmitted and the received. When the distance smaller the threshold, Xbee module will send signal to Arduino board and board will turn the LED on. 
 
-The connection diagrams are as follows
+## The connection diagrams 
 ### Transmitter
 ![](https://github.com/RH11180/ECE387-midterm/blob/master/transmitter.png)
+### Receiver
+https://github.com/RH11180/ECE387-midterm/blob/master/receiver.png
+
+## Real shooting
+### Transmitter
+https://github.com/RH11180/ECE387-midterm/blob/master/transmitter%20actual.jpg
+### Receiver
+https://github.com/RH11180/ECE387-midterm/blob/master/receiver%20actual.jpg
 
 # Code
 
