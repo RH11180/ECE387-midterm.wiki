@@ -57,5 +57,7 @@ Analogread of the arduino return the value form 0-1023 but the wireless I used i
 The basic functions of blind spot monitoring have been completed. The next task is to ensure the stability and practicality of this system
 
 # Reference
-
-https://www.arduino.cc/reference/en/language/functions/math/map/
+Arduino function "map":https://www.arduino.cc/reference/en/language/functions/math/map/
+How  HC - SR04 work and how to calculate the distance, Ultrasonic Ranging Module HC - SR04:http://www.micropik.com/PDF/HCSR04.pdf
+Exploring XBees and XCTU：https://learn.sparkfun.com/tutorials/exploring-xbees-and-xctu 
+Transfer data through xbee：http://www.ardumotive.com/how-to-use-xbee-modules-as-transmitter--receiver-en.html
