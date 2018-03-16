@@ -37,7 +37,7 @@ For example
 
 [Receiver](https://github.com/RH11180/ECE387-midterm/blob/master/receiver.ino)
 
-# Demonstration
+
 
 # Problems
 ## Problems encountered and solved 
@@ -54,3 +54,7 @@ Analogread of the arduino return the value form 0-1023 but the wireless I used i
 
 # Conclusion
 The basic functions of blind spot monitoring have been completed. The next task is to ensure the stability and practicality of this system
+
+# Reference
+
+https://www.arduino.cc/reference/en/language/functions/math/map/
