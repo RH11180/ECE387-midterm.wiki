@@ -24,14 +24,15 @@ For example
 ### Receiver
 ![](https://github.com/RH11180/ECE387-midterm/blob/master/receiver.png)
 
-## Real shooting
+## Real connection
 ### Transmitter
 ![](https://github.com/RH11180/ECE387-midterm/blob/master/transmitter%20actual.jpg)
 ### Receiver
 ![](https://github.com/RH11180/ECE387-midterm/blob/master/receiver%20actual.jpg)
 
 # Code
-
+[Receiver](https://github.com/RH11180/ECE387-midterm/blob/master/receiver.ino)
+Transmitter
 # Demonstration
 
 # Problems
