@@ -30,6 +30,8 @@ For example
 ### Receiver
 ![](https://github.com/RH11180/ECE387-midterm/blob/master/receiver%20actual.jpg)
 
+
+
 # Code
 [Transmitter](https://github.com/RH11180/ECE387-midterm/blob/master/Transmiter.ino)
 
@@ -38,5 +40,17 @@ For example
 # Demonstration
 
 # Problems
+## Problems encountered and solved 
+Analogread of the arduino return the value form 0-1023 but the wireless I used is onlt 4 bits with means allow the value form 0-511. However, 0-1023 corresponds to the theoretical measurement range of the ultrasonic module, in fact it only returns a value between 5-250. This makes the transfer value after the map function  only lay on 2-250. Led has no significant brightness changes for this reason. After adding several mathematical calculations and adjusting the threshold. Led works as expected. 
+## Problems still exist
+* The ultrasonic module is inaccurate. Theoretically, its measurement range is 5cm to 450cm. However, as the distance increases, the influence of the surrounding environment on the sensor becomes more serious. It can not feed back the actual value. Ultrasound can only accurately respond to objects within 70cm so far. 
+* There is a delay between Xbee wireless transmission modules, and it is not known whether there is any influence during driving.
+* Ardunio UNO is too big for a car equipment. Not easy to find the right place to install.
 
 # Possible future modifications
+* Replace the HC-SR04 with a more accurate sensor to increase measurement range.
+* Use arduino nano instead of uno to reduce device size.
+* Xbee is a complex chip and I hope I can reduce latency by trying different modes and settings.
+
+# Conclusion
+The basic functions of blind spot monitoring have been completed. The next task is to ensure the stability and practicality of this system
