@@ -15,13 +15,13 @@ The Arduino will send a high signal to HC-SR04 module, one of the speaker on the
 ### Transmitter
 ![](https://github.com/RH11180/ECE387-midterm/blob/master/transmitter.png)
 ### Receiver
-![]https://github.com/RH11180/ECE387-midterm/blob/master/receiver.png
+![](https://github.com/RH11180/ECE387-midterm/blob/master/receiver.png)
 
 ## Real shooting
 ### Transmitter
-![]https://github.com/RH11180/ECE387-midterm/blob/master/transmitter%20actual.jpg
+![](https://github.com/RH11180/ECE387-midterm/blob/master/transmitter%20actual.jpg)
 ### Receiver
-![]https://github.com/RH11180/ECE387-midterm/blob/master/receiver%20actual.jpg
+![](https://github.com/RH11180/ECE387-midterm/blob/master/receiver%20actual.jpg)
 
 # Code
 
